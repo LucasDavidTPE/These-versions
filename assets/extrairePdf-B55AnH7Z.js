@@ -1,0 +1,1 @@
+import{c as e,d as t}from"./index-bpMVuJfv.js";import{t as n}from"./lirePdf-fTYbELQZ.js";async function r(r){let i=await t(()=>import(`./pdf-M5_MTyn5.js`),[],import.meta.url);i.GlobalWorkerOptions.workerSrc=e;let a=i.getDocument({data:r.slice()});try{return await n(await a.promise)}finally{await a.destroy()}}export{r as annotationsPdf};
