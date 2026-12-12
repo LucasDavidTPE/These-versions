@@ -1,0 +1,1 @@
+import{I as e,Tt as t}from"./index-C3uM8n_P.js";import{t as n}from"./lirePdf-fTYbELQZ.js";async function r(r){let i=await t(()=>import(`./pdf-BdQEv3sx.js`),[],import.meta.url);i.GlobalWorkerOptions.workerSrc=e;let a=i.getDocument({data:r.slice()});try{return await n(await a.promise)}finally{await a.destroy()}}export{r as annotationsPdf};

@@ -1,0 +1,1 @@
+import{nd as e}from"./index-C3uM8n_P.js";var t=e();function n(e,n){(0,t.useEffect)(()=>{if(!e)return;let t=window.setTimeout(()=>document.getElementById(`${n}-${e}`)?.scrollIntoView({block:`center`}),50);return()=>clearTimeout(t)},[e,n])}export{n as t};
