@@ -1,0 +1,1 @@
+async function e(e,t){try{return t&&`ClipboardItem`in globalThis&&navigator.clipboard?.write?await navigator.clipboard.write([new ClipboardItem({"text/plain":new Blob([e],{type:`text/plain`}),"text/html":new Blob([t],{type:`text/html`})})]):await navigator.clipboard.writeText(e),!0}catch{try{return await navigator.clipboard.writeText(e),!0}catch{return!1}}}export{e as t};
